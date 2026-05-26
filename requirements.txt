@@ -1,5 +1,21 @@
-pandas
-requests
-networkx
-rapidfuzz
-matplotlib
+# Runtime deps for nordic-deal-sourcing-graph.
+# Pins are exact per PORTFOLIO_POLICY.md §4.
+requests==2.32.3
+pydantic==2.10.4
+python-dotenv==1.0.1
+pandas==2.2.3
+numpy==2.0.2
+click==8.1.7
+
+# Supplier-name normalization & fuzzy entity-grouping
+rapidfuzz==3.10.1
+
+# Graph operations (entity graph, optional GLEIF enrichment)
+networkx==3.4.2
+
+# Visualization (ranked-targets chart artifact)
+matplotlib==3.9.2
+
+# Dev / test
+pytest==8.3.4
+pytest-httpserver==1.1.0

@@ -1,0 +1,93 @@
+{
+  "notices": [
+    {
+      "notice-type": "can-standard",
+      "publication-number": "110738-2026",
+      "classification-cpv": [
+        "44611500",
+        "44611500"
+      ],
+      "publication-date": "2026-02-17+01:00",
+      "buyer-name": {
+        "swe": [
+          "FMV"
+        ]
+      },
+      "winner-name": {
+        "swe": [
+          "Elms Mekaniska AB"
+        ]
+      }
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "110776-2026",
+      "classification-cpv": [
+        "71630000",
+        "71630000"
+      ],
+      "publication-date": "2026-02-17+01:00",
+      "buyer-name": {
+        "swe": [
+          "AB Tierps kommunfastigheter"
+        ]
+      },
+      "winner-name": {
+        "swe": [
+          "kronohammaren AB"
+        ]
+      },
+      "tender-value-cur": [
+        "SEK"
+      ],
+      "tender-value": [
+        "489",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "notice-type": "can-standard",
+      "publication-number": "111114-2026",
+      "classification-cpv": [
+        "85141200",
+        "85141200",
+        "85141200"
+      ],
+      "publication-date": "2026-02-17+01:00",
+      "buyer-name": {
+        "swe": [
+          "Tierps kommun"
+        ]
+      },
+      "winner-name": {
+        "swe": [
+          "Colligo Vårdkompetens AB",
+          "Colligo Vårdkompetens AB",
+          "Colligo Vårdkompetens AB",
+          "Colligo Vårdkompetens AB"
+        ]
+      },
+      "tender-value-cur": [
+        "SEK"
+      ],
+      "tender-value": [
+        "0",
+        "650",
+        "650",
+        "0",
+        "650",
+        "650"
+      ]
+    }
+  ],
+  "totalNoticeCount": 2266,
+  "iterationNextToken": "AAABnmQz6IIAA2bnglcX5UyKP7JPFj9IxmiHv+N0AIRuKyXNCXoSCiCOEc9NQvnnnJKf4HfHFX1tnHxaDzmhpLqs6FA9K8qhKFb1wtaVB76DkouyvaCBgg==",
+  "timedOut": false
+}

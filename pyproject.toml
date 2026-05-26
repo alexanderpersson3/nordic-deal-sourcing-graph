@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nordic-deal-sourcing-graph"
+version = "0.1.0"
+description = "Ranks acquisition / investment targets from public Nordic & EU procurement, entity, and identifier data."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Alexander Persson" }]
+keywords = [
+    "finance",
+    "deal-sourcing",
+    "private-equity",
+    "ted",
+    "public-procurement",
+    "nordic",
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dynamic = ["dependencies"]
+
+[project.scripts]
+ndsg = "nordic_deal_graph.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/alexanderpersson/nordic-deal-sourcing-graph"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: integration tests that hit live TED / GLEIF endpoints (skipped by default)",
+]
+addopts = "-ra -q -m 'not slow'"
