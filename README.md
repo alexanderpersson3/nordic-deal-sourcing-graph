@@ -233,7 +233,7 @@ pytest -m slow               # adds live-TED integration test
 
 ---
 
-*Built to the standards in [`PORTFOLIO_POLICY.md`](../PORTFOLIO_POLICY.md):
+*Engineering standards:
 permissive code (MIT), public data first (TED v3, no key), every claim
 grounded in the artifact CSVs, entity-resolution honesty surfaced
 explicitly.*
