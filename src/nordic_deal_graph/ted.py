@@ -35,6 +35,7 @@ from __future__ import annotations
 
 import logging
 import os
+import time
 from datetime import date
 from typing import Iterator, Optional
 
@@ -263,9 +264,23 @@ class TEDClient:
             if token:
                 body["iterationNextToken"] = token
 
+            # Retry-with-exponential-backoff on 429 (rate limit). TED's
+            # nginx returns 429 without a Retry-After header, so we back
+            # off geometrically: 4s, 8s, 16s, 32s, then give up.
             resp = self._session.post(
                 TED_SEARCH_URL, json=body, timeout=self._timeout_s
             )
+            for attempt in range(4):
+                if resp.status_code != 429:
+                    break
+                delay = 4 * (2 ** attempt)
+                logger.warning(
+                    "TED returned 429; backing off %ds (attempt %d/4)", delay, attempt + 1
+                )
+                time.sleep(delay)
+                resp = self._session.post(
+                    TED_SEARCH_URL, json=body, timeout=self._timeout_s
+                )
             if resp.status_code != 200:
                 # Truncate response body in the error to keep logs sane
                 snippet = resp.text[:400]
